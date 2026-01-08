@@ -1,0 +1,374 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    scroll-behavior: smooth;
+}
+body{
+    background-color: rgb(0, 0, 34);
+    color: white;
+    font-family: 'Poppins',sans-serif;
+    padding-top: 80px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color: rgb(18, 18, 63);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    color: white;
+    
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    list-style: none;
+    margin: 0 23px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li :hover, nav a.active{
+    color: rgb(137, 137, 240);
+    
+}
+
+section {
+    padding-top: 10px; /* Adjust to match your navbar height */
+    margin-top: -10px; /* Negative margin to maintain original layout */
+}
+
+hr{
+    border: 0;
+    background-color: lightseagreen;
+    height: 1.2px;
+    margin: 3px 84px;
+}
+.left{
+    font-size: 1.5rem;
+    
+}
+.left a{
+    text-decoration: none; color:white;
+}
+.left a:hover{
+    color: rgb(137, 137, 240);
+    
+}
+.firstsection{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 50px 0px;
+}
+.firstsection > div{
+    width: 35%;
+}
+.leftsection{
+    font-size: 2.7rem;
+}
+.rightsection img{
+    width: 65%;
+}
+.purple{
+    color: rgb(168, 112, 221);
+}
+#element{
+    color:  rgb(168, 112, 221);;
+}
+
+
+/*about*/
+.about{
+    padding: 30px 0px;
+    color:white ;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+p{
+    
+    margin-left: 8rem;
+    margin-right:8rem;
+}
+h1{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    padding: 10px 25px;
+    text-align: center;
+    font-size: 1rem;
+    margin-top: 1rem;
+    color: white;
+    background-color: #3b0561;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    
+}
+
+.btn:hover{
+    background-color:#53078a; 
+}
+
+/*skills*/
+.skillsImg img{
+    height: 100px;
+    width: 100px;
+    margin: 2rem;
+}
+
+.skillsImg{
+    align-items: center;
+    justify-content: center;
+    margin-left: 5rem;
+    display: flex;
+}
+
+.htmlg {
+    width: 150px; /* Adjust size as needed */
+    border-radius: 10px; /* Optional: rounded corners */
+    box-shadow: 
+      0 0 10px #fc490b,
+      0 0 20px #fc490b,
+      0 0 30px #fc490b,
+      0 0 40px #fc490b;
+    animation: glowEffect 1.5s infinite;
+}
+.cssg{
+    width: 150px; /* Adjust size as needed */
+    border-radius: 10px; /* Optional: rounded corners */
+    box-shadow: 
+      0 0 10px #2196f3,
+      0 0 20px #2196f3,
+      0 0 30px #2196f3,
+      0 0 40px #2196f3;
+    animation: glowEffect 1.5s infinite;
+}
+.phpg {
+    width: 150px; /* Match your other tech logos */
+    border-radius: 10px; /* Slightly rounded corners */
+    box-shadow: 
+      0 0 10px #777BB4,  /* PHP's soft blue */
+      0 0 20px #777BB4,
+      0 0 30px #6181B6,  /* Medium blue */
+      0 0 40px #B0B3D6;  /* Light purple-blue blend */
+    animation: phpGlow 2s infinite alternate ease-in-out;
+}
+
+.jsg{
+    width: 150px; /* Adjust size as needed */
+    border-radius: 10px; /* Optional: rounded corners */
+    box-shadow: 
+      0 0 10px #ffdf00,
+      0 0 20px #ffdf00,
+      0 0 30px #ffdf00,
+      0 0 40px #ffdf00;
+    animation: glowEffect 1.5s infinite;
+}
+.laravelg {
+    width: 150px; /* Match your Figma logo size */
+    border-radius: 10px; /* Optional: rounded corners */
+    box-shadow: 
+      0 0 10px #FF2D20, /* Laravel red */
+      0 0 20px #FF2D20,
+      0 0 30px #F72C1F, /* Slightly darker red */
+      0 0 40px #FF5E3A; /* Orange accent for depth */
+    animation: glowEffect 1.5s infinite alternate;
+}
+.tailwindg {
+    width: 150px; /* Match your other logos */
+    border-radius: 10px; /* Optional: rounded corners */
+    box-shadow: 
+      0 0 10px #06B6D4,  /* Tailwind cyan */
+      0 0 20px #06B6D4,
+      0 0 30px #0EA5E9,  /* Slightly brighter blue */
+      0 0 40px #67E8F9;  /* Light cyan accent */
+    animation: tailwindGlow 2s infinite alternate ease-in-out;
+}
+.bootstrapg {
+    width: 150px; /* Match your other logos */
+    border-radius: 10px; /* Optional: rounded corners */
+    box-shadow: 
+      0 0 10px #7952B3,  /* Bootstrap purple */
+      0 0 20px #7952B3,
+      0 0 30px #563D7C,  /* Darker purple (Bootstrap's contrast) */
+      0 0 40px #9B7EDE;  /* Light purple accent */
+    animation: bootstrapGlow 2s infinite alternate ease-in-out;
+}
+
+.figmag{
+    width: 150px; /* Adjust size as needed */
+    border-radius: 10px; /* Optional: rounded corners */
+    box-shadow: 
+      0 0 10px #b659ff,
+      0 0 20px #b659ff,
+      0 0 30px #04cc7c,
+      0 0 40px #04cc7c;
+    animation: glowEffect 1.5s infinite;
+}
+
+.rightskills h2{
+    margin-bottom: 1rem;
+
+}
+.leftskills img{
+    width: 65%;
+}
+.leftskills{
+    margin-right: 5rem;
+}
+
+.softskills{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.rightskills{
+    margin-right: 20rem;
+}
+/*project*/
+#projects {
+    max-width: 1200px;
+    width: 100%;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+    margin-left: 7.5rem;
+}
+
+.project-card {
+    background-color:rgb(207, 207, 250);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    text-align: center;
+    padding: 10px;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    transition: transform 0.3s ease;
+    margin-bottom: 1rem;
+    
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    font-size: 20px;
+    color: #0f0f0f;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #111111;
+    font-size: 15px;
+    /*margin-bottom: 5px;*/
+    margin: 0px;
+}
+
+.project-card a {
+    display: inline-block;
+    text-decoration: none;
+    color: #1a73e8;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.project-card a:hover {
+    color: #0056b3;
+}
+/*
+.watch-video-link a {
+    color: #e91e63;
+    font-weight: bold;
+}
+
+.watch-video-link a:hover {
+    color: #b21852;
+}*/
+
+/*contact*/
+.contactbox {
+    background: #C33764;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to bottom, #1D2671, #C33764);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to bottom, #1D2671, #C33764); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    /*background-color:rgb(207, 207, 250);*/
+    border-radius: 18px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+    margin-left: 20rem;
+    margin-right: 20rem;
+    transition: transform 0.3s ease;
+    margin-bottom: 1rem;
+    
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    align-items: center;
+    gap: 10px;
+}
+.contact-info{
+    width: 400px;
+    height: 50px;
+    border: none;
+    outline: none;
+    padding-left: 25px;
+    font-weight: 500;
+    border-radius: 50px;
+}
+.form textarea{
+    height: 140px;
+    padding-top: 15px;
+    border-radius: 20px;
+}
+.contact-info:focus{
+    border: 3px solid rgb(32, 32, 56);
+}
+.form button{
+    display: flex;
+    align-items: center;
+    padding: 10px 25px;
+    font-size: 16px;
+    color: white;
+    gap: 10px;
+    background-color: #3b0561;
+    /*background: linear-gradient(rgb(21, 13, 107) 1.1%, rgb(188, 16, 80) 130.5%);*/
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+
+}
+.form button:hover{
+    background-color: #520688;
+}

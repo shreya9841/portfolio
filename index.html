@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="shortcut icon" href="s.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="myscript.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="left"><a href="#" class="top-link" >Shreya's Portfolio</a></div>
+        <div class="right">
+          <ul>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="firstsection" id="home">
+        <div class="leftsection">
+          Hi, My name is <span class="purple">Shreya Subedi</span>
+          <div>and I'm an aspiring</div>
+          <!--<div>Frontend Developer</div>-->
+          <span id="element"></span>
+        </div>
+        <div class="rightsection">
+          <img src="devimg.png" />
+        </div>
+      </section>
+      <hr/>
+      <!-- <section class="secondsection">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Work Experience</h1>
+        </section>-->
+        <!-- <section id="about">
+
+          <div class="about">
+            <div class="container">
+              <div class="row">
+                <div class="about-col">
+                  <h1>About Me</h1>
+                  <p>
+A passionate and dedicated BSc.CSIT student with a drive for technology and creativity. As an aspiring Web Developer, I specialize in backend development with a growing expertise in Laravel, while also nurturing my love for UI/UX design.<br>
+
+My toolkit includes HTML, CSS, Laravel,Tailwind,Bootstrap Figma, and hands-on experience through personal projects that sharpen my problem-solving and technical skills. Whether it’s crafting seamless user experiences or building robust backend systems,
+ I thrive on continuous learning and innovation.
+<br>
+Punctual, curious, and always eager to grow, I’m excited to collaborate, take on new challenges, and contribute to meaningful projects. Let’s connect and create something amazing together!
+                    
+                  </p>
+                </div>
+              </div>
+            </div>
+            <button class="btn" onclick="cv()">View Resume</button>
+          </div>
+          
+        
+
+        </section> -->
+      <section id="about">
+  <div class="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col">
+          <h1 class="about-title">About Me</h1>
+          <p class="about-text">
+            <span class="intro-line">I am a dedicated and enthusiastic BSc.CSIT student with a strong passion for technology and innovation. 
+              As an aspiring<strong> Web Developer,</strong>
+               I focus on <span class="highlight"> backend development,</span> with growing proficiency in <strong>Laravel.</strong> </span>
+             
+             
+          </p>
+          
+          <p class="about-text" style="margin-top: 5px; ">
+            My toolkit includes:
+            <ul class="skills-list" style="margin-left: 150px;">
+              <li><span class="skill-icon">🚀</span> <strong>Backend:</strong> Laravel, PHP</li>
+              <li><span class="skill-icon">🎨</span> <strong>Frontend:</strong> HTML, CSS, JavaScript, Tailwind, Bootstrap</li>
+              <li><span class="skill-icon">✨</span> <strong>Design:</strong> Figma, UI/UX principles</li>
+            </ul>
+          </p>
+          
+          <p class="about-text" style="margin-top: 5px; ">
+          I strive to build efficient, user-friendly solutions while constantly learning and improving my skills. 
+          With a curious and motivated mindset, I’m eager to collaborate on meaningful projects 
+          and grow alongside like-minded professionals.
+
+          </p>
+          
+
+        </div>
+      </div>
+    </div>
+    <button class="btn btn-resume" onclick="cv()" style="margin-top: 2rem;">
+      <span class="btn-icon" >📄</span> View Resume
+    </button>
+  </div>
+</section>
+      
+        <hr style="height: 1.5px;">
+      <section id="skills">
+        <div class="skills">
+          <h1 style="margin-top: 1rem; margin-bottom: 4rem;">Skills</h1>
+          
+          <div class="skillsImg" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem;">
+          <div class="skill">
+              <img src="html-5.png" alt="html" class="htmlg" style="display: block; margin: 0 auto;" />
+                <h3 style="text-align: center;">HTML</h3>
+          </div>
+          <div class="skill">
+          <img src="css-3.png" alt="css" class="cssg" style="display: block; margin: 0 auto;" />
+          <h3 style="text-align: center;">CSS</h3>
+          </div>
+  <div class="skill">
+    <img src="PHP-logo.svg.png" alt="php" class="phpg" style="display: block; margin: 0 auto;" />
+    <h3 style="text-align: center;">PHP</h3>
+  </div>
+  <div class="skill">
+    <img src="js.png" alt="JavaScript" class="jsg" style="display: block; margin: 0 auto;" />
+    <h3 style="text-align: center;">JavaScript</h3>
+  </div>
+  <div class="skill">
+    <img src="Laravel.svg.png" alt="Laravel" class="laravelg" style="display: block; margin: 0 auto;" />
+    <h3 style="text-align: center;">Laravel</h3>
+  </div>
+  <div class="skill">
+    <img src="Tailwind_CSS_Logo.svg.png" alt="Tailwind" class="tailwindg" style="display: block; margin: 0 auto;" />
+    <h3 style="text-align: center;">Tailwind</h3>
+  </div>
+  <div class="skill">
+    <img src="Bootstrap_logo.svg.png" alt="Bootstrap" class="bootstrapg" style="display: block; margin: 0 auto;" />
+    <h3 style="text-align: center;">Bootstrap</h3>
+  </div>
+  <div class="skill">
+    <img src="figma.png" alt="Figma" class="figmag" style="display: block; margin: 0 auto;" />
+    <h3 style="text-align: center;">Figma</h3>
+  </div>
+</div>
+
+          
+          <!--<div class="softskills">
+            <h2>Soft skills</h2>
+          
+          </div>-->
+          <section class="softskills">
+            <div class="leftskills">
+              <img src="Presentation 6.png" />
+              
+            </div>
+            <div class="rightskills">
+              <h2>Soft skills</h2>
+              <!--<div>Frontend Developer</div>-->
+              <ul>
+                <li>Communication</li>
+                <li>Teamwork</li>
+                <li>Problem Solving</li>
+                <li>Time Management</li>
+                <li>Creativity</li>
+              </ul>
+              
+            </div>
+          </section>
+          
+        </div>
+
+      </section>
+      
+      <hr style="height: 1.5px;">
+      <!-- Project  -->
+
+      <section class="projects" id="projects">
+        <h1 style="margin-top: 1rem;margin-left: 8rem;">Projects</h1>
+        <div class="project-container">
+          <!-- Project 1 -->
+          <div class="project-card">
+            <img src="images/todolist.png" alt="Project 1 Image">
+            <h3>Todo List</h3>
+            <p>It is a todo list,build using HTML,CSS and JS.</p>
+            <a href="videos/todo.mp4" target="_blank">View Project</a>
+              
+          </div>
+          <!-- Project 2 -->
+          <div class="project-card">
+            <img src="images/recipe.png" alt="Project 2 Image">
+            <h3>Recipe Finder</h3>
+            <p>It is a Recipe finder which uses API ,build using HTML,CSS and JS.</p>
+            <a href="videos/recipe.mp4" target="_blank">View Project</a>
+            
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card">
+          <img src="images/weather.png" alt="Project 3 Image">
+          <h3>Weather app</h3>
+          <p>A weather app which uses API to fetch data,build using HTML,CSS and JS</p>
+          <a href="videos/weather.mp4" target="_blank">View Project</a>
+          
+        </div>
+        <!-- Project 4 -->
+          <div class="project-card">
+            <img src="images/login.png" alt="Project 4 Image">
+            <h3>Login Page</h3>
+            <p>This is a simple login page,build up using HTML and CSS</p>
+            <a href="https://github.com/shreya9841/login.git" target="_blank">View Project</a>
+        </div>
+
+         <!-- Project 5 -->
+        <div class="project-card">
+          <img src="images/calcu.png" alt="Project 5 Image">
+          <h3>Basic Calculator</h3>
+          <p>Basic calculator using HTML,CSS and JS.</p>
+          <a href="videos/clacu.mp4" target="_blank">View Project</a>
+            
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card">
+            <img src="images/sportifyfig.png" alt="Project 6 Image">
+            <h3>Sportify Interface</h3>
+            <p>This sportify interface is cloned using Figma.</p>
+            <a href="images/sportifyfig.png" target="_blank">View Project</a>
+            
+        </div>
+
+        <!-- Project 7 -->
+        <div class="project-card">
+            <img src="images/imageslider.png" alt="Project 7 Image">
+            <h3>Image Slider</h3>
+            <p>A simple automatic image slider with indicating buttons and displayed in loop.</p>
+            <a href="videos/slider.mp4" target="_blank">View Project</a>
+            <!--<p class="watch-video-link"><a href="video.html" target="_blank">Watch Video</a></p>-->
+        </div>
+
+        <!-- Project 8 -->
+        <div class="project-card">
+            <img src="images/mediimg.png" alt="Project 8 Image">
+            <h3>E-commerce website</h3>
+            <p>This is a e-commerce website for onlide medicine delivery.</p>
+            <a href="" target="_blank">Project under construction</a>
+           <!-- <p class="watch-video-link"><a href="video.html" target="_blank">Watch Video</a></p>-->
+        </div>
+      </div>
+      
+      </section>
+
+      <hr style="height: 1.6px; margin-top: 3rem;">
+      <!--contact-->
+      <section id="contact">
+        <h1 style="margin-top: 1rem;">Contact</h1>
+        <div class="contactbox">
+          <h3 style="color: rgb(196, 190, 190); margin-bottom: 1rem; ">Let's Connect</h3>
+
+          <form action="https://api.web3forms.com/submit" method="POST" class="form">
+
+            <input type="hidden" name="access_key" value="ff4093ef-8bec-4a17-8612-f9cfaf9539f6">
+            <input type="text" name="name" placeholder="Your Name" class="contact-info" required>
+            <input type="email" name="email" placeholder="Your Email" class="contact-info" required>
+            <textarea name="message" placeholder="Your Message" class="contact-info" required></textarea>
+            <button type="submit">Submit</button>
+          </form>
+      </div>
+      </section>
+
+    </main>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      var typed = new Typed("#element", {
+        strings: ["Frontend Developer", "UI/UX designer", "Video Editor","Frontend Developer"],
+        typeSpeed: 50,
+      });
+    </script>
+
+    
+
+    </div>
+  </body>
+</html>
